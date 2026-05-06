@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+    margin: 30px;
+    padding: 0;
+    font-family: 'trebuchet ms', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans, italic, sans-serif;
+}
+
+
+.container1 {
+    /* background-color: black; */
+    background-image: url(/Images/image.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.heading1 {
+    color: rgb(18, 14, 222);
+    text-align: center;
+    padding: 10px;
+    font-size: 30px;
+}
+.paragraph1 {
+    color: rgb(230, 224, 224);
+    text-align: center;
+    padding: 10px;
+    font-size: 26px;
+}
+
+.image1 {
+    text-align: center;
+}
+
+.image-division {
+    text-align: center;
+}
+
+
+
